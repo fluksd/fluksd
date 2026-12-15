@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Fluke (Kullachat Tangwongchai) 👋
 
-<!--
-**fluksd/fluksd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year **Computer Engineering** student at **SIIT, Thammasat University** (Bangkok), on the **Cloud Computing & Cybersecurity** track.
 
-Here are some ideas to get you started:
+- 💼 Former Full-Stack Developer Intern at **NECTEC** (Thai Sign Language learning website: UI/UX, Godot game, 3D hand model)
+- 🤖 2nd place, rescue-robot workshop, Osaka Institute of Technology, Japan (2026)
+- 🔐 Looking for internships in **cybersecurity** and **software engineering**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech
+**Languages:** Python · C · Java · JavaScript · TypeScript · Assembly  
+**Web & data:** React · Next.js · Node.js · MySQL  
+**Tools:** Git · Docker · Linux (Ubuntu) · WSL · Arduino · Godot
+
+## 📂 Projects
+| Project | What it is |
+|---|---|
+| [Arduino Reaction-Time Tester](https://github.com/fluksd/arduino-reaction-time-tester) | Reaction-time / fatigue test game: state machine, debounced buttons, OLED, 7-segment, buzzer |
+| Runner Event Registration Platform | Web platform for race registration (CSS326, team of 4): ER model, MySQL schema, update/delete features |
+| Medical Cost Regression | Least-squares regression on a Kaggle dataset (CSS322, team of 5) |
+
+## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/kullachat-tangwongchai)
